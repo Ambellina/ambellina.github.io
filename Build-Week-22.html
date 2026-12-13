@@ -1,0 +1,2016 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://ambellina.github.io/Build-Week-22">
+    <title>Build Week 22 | My Journal</title>
+    <meta name="description" content="Mon 17 - Sun 23 Aug" />
+    <meta name="author" content="amber" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Build Week 22 | My Journal" />
+    <meta property="og:site_name" content="My Journal" />
+    <meta property="og:description" content="Mon 17 - Sun 23 Aug" />
+    <meta property="og:url" content="https://ambellina.github.io/Build-Week-22">
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-08-23T00:00:00+00:00" />
+    <meta property="article:author" content="@">
+    <meta property="article:tags" content="tugrabakh">
+    <meta property="og:image" content="https://ambellina.github.io/assets/images/journal-images/tugrabakh/Build-Week-22/Cover.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:title" content="Build Week 22 | My Journal">
+    <meta name="twitter:description" content="Mon 17 - Sun 23 Aug">
+    <meta name="twitter:creator" content="@amber">
+    <meta name="twitter:site" content="@false">
+    <meta name="twitter:card"  content="summary_large_image">
+    <meta name="twitter:image" content="https://ambellina.github.io/assets/images/journal-images/tugrabakh/Build-Week-22/Cover.jpg">
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "url": "https://ambellina.github.io/Build-Week-22",
+      "name": "Build Week 22",
+      "headline": "Build Week 22",
+      "keywords": "tugrabakh",
+      "description": "Mon 17 - Sun 23 Aug",
+      "datePublished": "2026-08-23 00:00:00 +0000",
+      "dateModified": "2026-08-23 00:00:00 +0000",
+      
+      
+      
+      
+      
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ambellina.github.io/Build-Week-22"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ambellina.github.io/assets/images/journal-images/tugrabakh/Build-Week-22/Cover.jpg"
+      }
+    }
+    </script>
+
+    
+    <!-- Site Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://ambellina.github.io/assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://ambellina.github.io/assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://ambellina.github.io/assets/images/favicon-16x16.png">
+    <link rel="manifest" href="https://ambellina.github.io/site.webmanifest">
+    <link rel="mask-icon" href="https://ambellina.github.io/assets/images/safari-pinned-tab.svg" color="#f66904">
+    <meta name="apple-mobile-web-app-title" content="peter.dolkens.me">
+    <meta name="application-name" content="peter.dolkens.me">
+    <meta name="msapplication-TileColor" content="#f66904">
+    <meta name="theme-color" content="#f66904">
+
+    <!-- Font Embed Code -->
+    <link href="//fonts.googleapis.com/css?family=Lato:400,400italic,700,700italic%7CPlayfair+Display:400,400italic,700,700italic&display=swap" rel="stylesheet" type="text/css" />
+
+    <!-- CSS Styles -->
+    <link href="https://ambellina.github.io/assets/css/style.css?v=202612130850340000" rel="stylesheet">
+
+</head>
+
+<body class="home-template">
+
+    
+    <!-- Password Protection -->
+<style>
+    #password-overlay,
+    #share-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #1a1a2e;
+        z-index: 99999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Lato', sans-serif;
+    }
+    #share-overlay {
+        display: none; /* hidden until the share flow decides to show it */
+    }
+    #password-overlay .password-box,
+    #share-overlay .password-box {
+        background: #fff;
+        padding: 40px;
+        border-radius: 8px;
+        text-align: center;
+        max-width: 400px;
+        width: 90%;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    }
+    #password-overlay h2,
+    #share-overlay h2 {
+        margin: 0 0 10px 0;
+        color: #333;
+        font-family: 'Playfair Display', serif;
+    }
+    #password-overlay p,
+    #share-overlay p {
+        color: #666;
+        margin: 0 0 25px 0;
+    }
+    #password-overlay input,
+    #share-overlay input {
+        width: 100%;
+        padding: 12px 15px;
+        font-size: 16px;
+        border: 2px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+        transition: border-color 0.2s;
+    }
+    #password-overlay input:focus,
+    #share-overlay input:focus {
+        outline: none;
+        border-color: #f66904;
+    }
+    #password-overlay button,
+    #share-overlay button {
+        background: #f66904;
+        color: #fff;
+        border: none;
+        padding: 12px 30px;
+        font-size: 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: opacity 0.2s;
+    }
+    #password-overlay button:hover,
+    #share-overlay button:hover {
+        opacity: 0.9;
+    }
+    #password-overlay .error,
+    #share-overlay .error {
+        color: #e74c3c;
+        margin-top: 10px;
+        display: none;
+    }
+    .site-hidden {
+        display: none !important;
+    }
+    /* Shared (guest) view: keep post navigation, hide the menu and
+       any links that lead out of the shared post (logo/home + tags) */
+    body.shared-view .sidebar-toggle,
+    body.shared-view .sidebar,
+    body.shared-view .site-logo,
+    body.shared-view .site-title,
+    body.shared-view .tag-links {
+        display: none !important;
+    }
+</style>
+
+<div id="password-overlay">
+    <div class="password-box">
+        <h2>Welcome</h2>
+        <p>This site is password protected.</p>
+        <form id="password-form">
+            <input type="password" id="site-password" placeholder="Enter password" autocomplete="off" autofocus>
+            <button type="submit">Enter</button>
+            <p class="error" id="password-error">Incorrect password. Please try again.</p>
+        </form>
+    </div>
+</div>
+
+<div id="share-overlay">
+    <div class="password-box">
+        <h2>Welcome</h2>
+        <p>Please enter the username and password you were given.</p>
+        <form id="share-form">
+            <input type="text" id="share-username" placeholder="Username" autocomplete="off" autocapitalize="off" autocorrect="off">
+            <input type="password" id="share-password" placeholder="Password" autocomplete="off">
+            <button type="submit">Enter</button>
+            <p class="error" id="share-error">Incorrect username or password. Please try again.</p>
+        </form>
+    </div>
+</div>
+
+<script>
+(function() {
+    var SITE_PASSWORD  = 'cherry5Chipper';
+    var SHARE_USERNAME = 'Gerros';
+    var SHARE_PASSWORD = 'happyCows319';
+    var IS_SHAREABLE   = true;
+
+    var SITE_COOKIE  = 'site_authenticated';
+    var SHARE_COOKIE = 'share_authenticated';
+    var COOKIE_DAYS  = 30;
+    var DEBUG        = true;
+
+    function log(message) {
+        if (DEBUG) {
+            console.log('[Password Protection] ' + message);
+        }
+    }
+
+    function setCookie(name, value, days) {
+        var expires = '';
+        if (days) {
+            var date = new Date();
+            date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+            expires = '; expires=' + date.toUTCString();
+        }
+        document.cookie = name + '=' + value + expires + '; path=/; SameSite=Strict';
+        log('Cookie set: ' + name + '=' + value + ', expires in ' + days + ' days');
+    }
+
+    function getCookie(name) {
+        var nameEQ = name + '=';
+        var cookies = document.cookie.split(';');
+        for (var i = 0; i < cookies.length; i++) {
+            var c = cookies[i].trim();
+            if (c.indexOf(nameEQ) === 0) {
+                var value = c.substring(nameEQ.length);
+                log('Cookie found: ' + name + '=' + value);
+                return value;
+            }
+        }
+        log('Cookie not found: ' + name);
+        return null;
+    }
+
+    // A guest link is anything with "share" in the query string, e.g. ?share
+    var shareRequested = location.search.toLowerCase().indexOf('share') !== -1;
+
+    log('Initializing password protection...');
+    log('Shareable post: ' + IS_SHAREABLE + ', share requested: ' + shareRequested);
+
+    function whenReady(fn) {
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', fn);
+        } else {
+            fn();
+        }
+    }
+
+    // --- Access decisions -------------------------------------------------
+
+    // 1. Owner already authenticated -> full site, as normal.
+    if (getCookie(SITE_COOKIE) === 'true') {
+        log('Owner authenticated via cookie - granting full access');
+        document.getElementById('password-overlay').style.display = 'none';
+        return;
+    }
+
+    // 2. Guest already authenticated -> shared view on any shareable post.
+    if (getCookie(SHARE_COOKIE) === 'true' && IS_SHAREABLE) {
+        log('Guest authenticated via cookie - granting shared view');
+        document.getElementById('password-overlay').style.display = 'none';
+        whenReady(function() { document.body.classList.add('shared-view'); });
+        return;
+    }
+
+    // 3. Fresh guest arriving via a share link on a shareable post -> guest login.
+    if (IS_SHAREABLE && shareRequested && SHARE_USERNAME) {
+        log('Share link on a shareable post - showing guest login');
+        whenReady(initShareLogin);
+        return;
+    }
+
+    // 4. Everything else -> normal site password prompt.
+    log('No valid authentication found - showing site password prompt');
+    whenReady(initSiteLogin);
+
+    // --- Login handlers ---------------------------------------------------
+
+    function initSiteLogin() {
+        var pageEl = document.getElementById('page');
+        if (pageEl) { pageEl.classList.add('site-hidden'); }
+
+        document.getElementById('password-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var entered = document.getElementById('site-password').value;
+            log('Site password attempt - length: ' + entered.length);
+
+            if (entered === SITE_PASSWORD) {
+                log('Site password correct - granting access');
+                setCookie(SITE_COOKIE, 'true', COOKIE_DAYS);
+                document.getElementById('password-overlay').style.display = 'none';
+                if (pageEl) { pageEl.classList.remove('site-hidden'); }
+            } else {
+                log('Site password incorrect - access denied');
+                document.getElementById('password-error').style.display = 'block';
+                document.getElementById('site-password').value = '';
+                document.getElementById('site-password').focus();
+            }
+        });
+    }
+
+    function initShareLogin() {
+        document.getElementById('password-overlay').style.display = 'none';
+        var overlay = document.getElementById('share-overlay');
+        overlay.style.display = 'flex';
+
+        var pageEl = document.getElementById('page');
+        if (pageEl) { pageEl.classList.add('site-hidden'); }
+
+        document.getElementById('share-username').focus();
+
+        document.getElementById('share-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var u = document.getElementById('share-username').value;
+            var p = document.getElementById('share-password').value;
+            log('Guest login attempt for username: ' + u);
+
+            if (u === SHARE_USERNAME && p === SHARE_PASSWORD) {
+                log('Guest credentials correct - granting shared view');
+                setCookie(SHARE_COOKIE, 'true', COOKIE_DAYS);
+                overlay.style.display = 'none';
+                if (pageEl) { pageEl.classList.remove('site-hidden'); }
+                document.body.classList.add('shared-view');
+            } else {
+                log('Guest credentials incorrect - access denied');
+                document.getElementById('share-error').style.display = 'block';
+                document.getElementById('share-password').value = '';
+                document.getElementById('share-username').focus();
+            }
+        });
+    }
+})();
+</script>
+
+    
+
+    <div id="page" class="site">
+
+        
+        <header class="site-header">
+
+    
+    <h1 class="site-title" style="margin-top: 1em">
+      <a href="https://ambellina.github.io" rel="home">
+        <svg viewBox="0 0 100 100" height="4em" width="4em" style="float: left; margin-top: -1.1em">
+          <title></title>
+          <use xlink:href="https://ambellina.github.io/assets/images/branding.svg#logo" />
+        </svg>
+        My Journal
+      </a>
+    </h1>
+    
+
+    <a class="sidebar-toggle">
+        <span class="screen-reader-text">Menu and Widgets</span>
+        <span class="icon" aria-hidden="true"></span>
+    </a>
+
+</header><!-- .site-header -->
+
+        
+        
+
+        
+
+
+
+
+
+
+<main class="site-main">
+    <div class="site-content">
+
+        <article class="post-template">
+
+            <header class="cover post-header">
+                <div class="cover-bg" style="background-image: url(https://ambellina.github.io/assets/images/journal-images/tugrabakh/Build-Week-22/Cover.jpg)">
+                </div>
+
+                
+                <a href="https://ambellina.github.io/Build-Week-21" class="arrow-left header-nav-arrow" title="Previous: Build Week 21">
+                    <span class="screen-reader-text">Previous Post</span>
+                </a>
+                
+
+                
+
+                <div class="cover-content">
+                    <div class="inner">
+                
+                        
+                        <div class="tag-links">
+                            
+                            <a href='https://ambellina.github.io/tag/tugrabakh/'>tugrabakh</a>
+                            
+                        </div><!-- .tag-links -->
+                        
+                
+                        <h1 class="post-title">Build Week 22</h1>
+
+                        
+                        <p class="post-excerpt">Mon 17 - Sun 23 Aug</p>
+                        
+
+                        <div class="post-meta">
+                            <span class="post-meta-wrap">
+                                
+                                
+                                
+                                
+
+                                <time class="published" datetime="2026-08-23">
+                                    August 23, 2026
+                                </time>
+                            </span>
+                        </div><!-- .post-meta -->
+                
+                        <a href="#" class="arrow-down"><span class="screen-reader-text">Scroll Down</span></a>
+                    </div><!-- .inner -->
+                </div><!-- .cover-content -->
+            </header><!-- .cover -->
+            
+    
+        
+    
+
+
+
+            <div class="inner">
+                <div class="post-content">
+                    <figure class="kg-card kg-image-card kg-image-inline kg-no-gallery" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Amber-Icon.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">Author: Amber</figcaption> 
+    
+</figure>
+
+<p>An early start for Pete today - Monday had finally arrived and he wanted to be up early to meet with Mick the electrician.  As it turned out, Pete was ready at 7:30 but no-one else arrived until 8 (which is late for the usual crew who are normally here before 7!)</p>
+
+<p>Mick arrived without his usual trailer - apparently the weight of all the cables he was bringing for us was already causing the chain that he’d use to connect the trailer to drag, and he didn’t want the added weight of the trailer as well.</p>
+
+<p>The plumber arrived at 10:40.  About an hour later I saw a young guy jogging down the driveway and thought a big delivery might be coming - sure enough it was the bricks!</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/119.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/120.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/121.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/122.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>The plumber left at 2:45 and the others between 3:10 - 3:30.</p>
+
+<p>Later Pete gave me a rambling update about his day, which I’ve probably captured quite poorly, but better than nothing I guess!</p>
+
+<p><em>Electrical with Mick</em> -</p>
+<ul>
+  <li>Pete went through the electricity plan with Mick and discussed the notes and questions he had - everything was fine.</li>
+  <li>Mick had an old link to Pete’s plan software which showed him everything (not just what he had to do) and he’d been freaking out a little bit.</li>
+  <li>They talked through a bunch of stuff including isolator switches - the regulations are a bit over the top but they’ve found a sneaky workaround.</li>
+  <li>Spoke about other codes and regulations.</li>
+  <li>Mick spent a while talking about the trenching - he hadn’t realised it had already been done.</li>
+  <li>Spoke about the cable tray - he may use it, will probably get a divider to ensure there’s isolation.</li>
+  <li>Spoke about light switches and how they might work with the studs.</li>
+  <li>Deleted the heated towel racks from the main bathroom.</li>
+  <li>Mick left early as there weren’t any masks for him and Lukas was cutting the concrete and there was a lot of dust.</li>
+</ul>
+
+<p>Pete spoke to Lukas about the gutter - the downpipe outlet didn’t line up with the ground pipe - Lukas said he’d moved it so it wouldn’t block the window.  He joked that now it would piss Stu the plumber off hehe He said the Stu usually likes to set a lot more up right at the start, but then the concreters always end up putting star pickets through his pipes.</p>
+
+<p>Pete came back to the cottage to make a couple of improvements to his plans including adding a smoke alarm to the battery shed, and putting the septic connection in.  He had to call Lloyd about the septic - there was conduit for it, but we weren’t sure how much cable was needed.  Lloyd was in WA.  He’d told us before the build that he’d want to start work on the septic soon after the slab had gone down, but for some reason he’s been MIA.</p>
+
+<p>Pete’s plan had a button to show the full switchboard layout, but it was a bit hidden - he made the button bigger and Mick was very happy.</p>
+
+<p>Pete went back up to the house site and did a walk around with Stu the plumber.</p>
+<ul>
+  <li>Future dishwasher will be in the corner of the pantry now, as Stu wanted it next to the hot water.</li>
+  <li>For the laundry toilet, we’d said not to bother with a sink as people could just wash their hands in the laundry, but apparently that’s not allowed.  Apparently the sink is meant to ‘charge the waste’ whatever that means…I think Pete’s explanation was that it “<em>delivers the water that keeps it blocked so the stink doesn’t get ya</em>” haha</li>
+  <li>Spoke about garden taps - there are normally 4 in the provisions, they’ve positioned 3 so far around the house.</li>
+  <li>They’ll put a water outlet above the fridge, in case we one day get a fridge that needs water.  Also another outlet for where we might have the robot vacuum in case it has some mopping feature.</li>
+  <li>They discussed the shower heights - obviously they need to accommodate Pete, but I’m slightly worried I’m going to struggle to reach the toggle.</li>
+  <li>Tap heights will be 1100.</li>
+  <li>They agreed on placement for the water spout for the bath.</li>
+  <li>They spoke about the shaving cabinets - we’re going to double the bathroom wall so the cabinets can be recessed (otherwise we won’t get full marks on The Block haha)</li>
+  <li>He spoke about the pump - Stu was quite excited about a discount he could get us, but Pete said he’d already gotten it (the pump and the discount!)</li>
+  <li>Spoke about filtration - we already have that too - he might just run mains back to where we want it.</li>
+  <li>Overall he seems more amicable now, compared with earlier on he seemed quite put out by any suggested deviations.</li>
+</ul>
+
+<p>Some other points from the day -</p>
+<ul>
+  <li>Lukas will be wrapping the house on Tuesday, before the brickies start.</li>
+  <li>They spoke about spiders - they’ll try to keep them away for me haha</li>
+  <li>Agreed Bill will be able to be on site and help Pete pull the cables.</li>
+  <li>Pete got to use Lukas’ nail gun - though he didn’t know at first he should use it at an angle, and he’ll have to cut off some sharp pointy bits from his first attempts.</li>
+  <li>Pete got about 1/3 of the cable tray supported.</li>
+  <li>The plasterer was there for a bit with his offsider - the main guy got called away and the apprentice didn’t know what to do with himself hehe he was learning how to measure up.  Pete said later that the plasterer (Macho?) was a good instructor.</li>
+</ul>
+
+<p>I headed up at about 3:40 to get my daily photos.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/22.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/23.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/24.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/25.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/26.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/27.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/29.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">This is where they'd been cutting the concrete, preparing to install the doors.</figcaption> 
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/28.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">Pew Pew!</figcaption> 
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/30.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">All Mick's cables.</figcaption> 
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/31.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">Some of Pete's cable trays.</figcaption> 
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/32.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<div class="day-divider">
+    <span class="day-divider-date">Tue 18 Aug</span>
+</div>
+
+<p>Lukas was back to his early starts today, arriving at 6:27 with a digger and IBC.  Packer Bricklaying were next at 6:43 with a loooong truck and trailer.  Bennetts the roofer sped past at 7:11, followed by a grey hilux - both transporting (some more roof bits?) on their roof racks.  A white Ute and trailer arrived at 7:46, and Mick the electrician arrived at 8:03.  It was a packed house!</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/01.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/02.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/03.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/04.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/05.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/06.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Pete had headed up at 7:53.  He returned just after 9 to get a ladder.  I was in the loo when I heard the buggy and opened the window to call out and wave to him - I was very offended that he didn’t wave back, but later I found out he’d been driving with one hand and holding the ladder with the other haha</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/07.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/08.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>The grey Ute and the roofer left at 9:15 and 9:16.</p>
+
+<p>The brick truck had arrived at 9 but the man had decided not to come up today.  Instead he used his fancy tricycle forklift to transport the bricks one batch at a time.  Here he is on his first run at 9:18.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/09.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/10.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<figure class="kg-card kg-embed-card">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; width: 100%;">
+        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/rE2DibuK37E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+    </div>
+    
+</figure>
+
+<p>Meanwhile there were even more arrivals! A white Ute at 9:21 and a grey 4WD at 9:30.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/11.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/12.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Pete had sent me a text earlier saying “<em>Lukas wants you to come up and sign off on the mortar when you’re up. Troweled instead of Raked.</em>”  I’d asked if they were in a rush and should I come up before my shower, but Pete said ‘no rush’.  So I had my shower and got dressed and headed up a bit after 9:30.  As I walked up the driveway I saw the Brickie forklift man coming back from his 4th trip.</p>
+
+<p>When I arrived at the house site, Lukas came over and we had a little chat - he’d had a nice time at the snow though he’d picked up a cold.  He asked if Pete had told me about the mortar and I said yes - then he asked if I could come back in a couple of hours to check it out - it turns out the brickies hadn’t started yet.  I told Pete for future reference that “no rush” is not the same as “don’t bother coming yet, it’s not even ready!” haha</p>
+
+<p>It started pouring so I let Lukas get back to work. I took a quick photo of the wrap then started to head back - I saw the forklift was doing trip number 5 and a Mitre 10 truck was following him up with our cement delivery, so I waited in the buggy (which was up at the house site) for them to pass.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 41%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/38.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 55%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/13.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>As I was walking back, the forklift man had a quick chat to me, he was nice.  He was saying he was glad the weather was better yesterday!</p>
+
+<p>How cute is his vehicle!</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/39.jpg" alt="" />
+    
+    
+</figure>
+
+<p>He did 12 trips in total, with an average of 5mins per trip, which I thought was pretty quick!!</p>
+
+<p>The glass truck arrived at 10:30.  Unfortunately Lukas had ducked out about 15mins earlier, so wasn’t there to help unload.  The glass deliverer refused to help, as it’s the owner’s responsibility to take the glass off the truck.  So the other workers and Pete all chipped in.  Lukas had also taken his special glass suction holder things, so the guys had to just grab on to the edges and hope for the best - a mean feat in the very slippery mud!  But thankfully they managed without any drama.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/123.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/124.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<figure class="kg-card kg-embed-card">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; width: 100%;">
+        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/qmQ4O2vC644" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+    </div>
+    
+</figure>
+
+<p>About 2:20 Pete and I walked down to get a parcel, then 2:30 up to the house site.  Pete joked that he’d thought earlier that it must have been nearly home time, but it was only midday haha we spoke to Lukas and asked if it was time to discuss the mortar yet, and he wasn’t sure but called us over to have a look - he introduced us to Nathan and Leon who were doing the work.  They weren’t really ready for us yet, but they took a quick break to say hello and do an example of each type for us.  Nathan explained that no-one really gets raked mortar anymore and he only keeps the tool to use on old houses who are getting more brickwork done and trying to match it up.  He said it is too exposed to elements - gets too dirty, retains water, and overall deteriorates more quickly. He recommended troweled was the way to go, and we agreed.  It started to pour again and I joked that I better stop visiting because I keep bringing the rain.</p>
+
+<p>Everyone had headed home by 4:30 so I made Pete some crunchy bread, he did his drone shot, and we went back up to the house site to look around.  It was so wet and boggy!!</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/40.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/41.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/42.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/43.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/44.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>We had a look at some of the glass.  Disaster!  The main bathroom, where we’d been planning to have relaxing baths gazing at neighbour Pete’s majestic hills, had had the glass acid etched, meaning we couldn’t see through at all.  So sad.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/45.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/46.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>I admired some more of Pete’s cable trays, and had a look at Mick’s work so far - he had big spools of flatter white cable (compared with Pete’s) that he’d started pulling in the guest bedroom and dining areas.  We also spotted some areas where the water was getting in, that we thought it probably shouldn’t have been - but we found out later that was expected and has been finished off now.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/47.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/48.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/49.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/50.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/51.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Pete mentioned that the plumber had caused a few headaches for Mick by moving the dishwasher.  But in more positive news, he was happy with Pete’s program.  He had some suggested improvements and Pete got Claude to make the changes from his phone while up on the site - Mick was super impressed.</p>
+
+<p>Next we checked out how the brickies had gotten on - they’d set things out and done a couple of rows.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/52.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/53.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/54.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>I waited while Pete finished his last tasks for the day - clamping the wood then securing it with the nail gun.</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/55.jpg" alt="" />
+    
+    
+</figure>
+
+<p>We both had naps before our evening of work.</p>
+
+<div class="day-divider">
+    <span class="day-divider-date">Wed 19 Aug</span>
+</div>
+
+<p>The brickies arrived at 6:50 and the others trickled in at 7:17, 7:50, 7:56, 8:04 - Pete headed up at about 8:10.</p>
+
+<p>At 8:30 Pete came back to get his crayon - he didn’t want to wake me up to get it and didn’t want to come in with muddy shoes, so instead he spent a few mins vigorously wiping his feet on the verandah and woke me up anyway haha</p>
+
+<p>Pete headed back up, driving with one hand again!</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/14.jpg" alt="" />
+    
+    
+</figure>
+
+<p>I got ready and got to work.</p>
+
+<p>Pete found out some annoying news - the mixers we thought we’d bought (pictured below) turned out to actually only include the wall plate - very misleading!!</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 30%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/56.jpg" alt="" />
+    
+    
+</figure>
+
+<p>V&amp;B arrived at about 10:10 - we had a quick hello then they headed up to the house site and I got back to work.</p>
+
+<p>Vicki made a new friend.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/15.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/16.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>It was 11:45 and we debated about what to do for lunch - I decided I’d work another 30mins or so then head into town to get supplies.  I got back to work.  About 5 mins later the boys came down wanting lunch haha</p>
+
+<p>We all headed in to Woolies in the Shark - we bought a chicken, bread, avocado and tomato for lunch, as well as supplies to have Nachos another night.</p>
+
+<p>I got back to work until 4:30, just as the brickies were the last to leave for the day.  First in and last out, they had the longest day at 9hrs 40mins<sup>1</sup>.</p>
+
+<p>I went up and took my daily photos.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/57.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/58.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/59.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/60.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/61.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>The main doors off the dining hall had gone in.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/62.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/63.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Pete and Bill were still hard at work.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/64.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/65.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/66.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">The white cables on the left were Mick's electrical cables while Pete and Bill were working on the data cables.</figcaption> 
+    
+</figure>
+
+</div>
+
+<p>I had a closer look at some of the latest work.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/67.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/68.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/69.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/70.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>When the window glass had arrived, we’d been somewhat surprised at how small the glass was for the top windows.  We found out today that the wrong size had been delivered, but the correct size was even smaller!  172 instead of 192.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/84.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">The openings were quite reasonable...</figcaption> 
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/85.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">...But so much of the space was taken up by the window frame.  Here you can see the glass size compared to the tiny slot it needs to fit.</figcaption> 
+    
+</figure>
+
+</div>
+
+<p>After we headed back to the cottage, I got the bins ready and Pete and I took them down to the road.  We’d also brought a carrot for the horse but before we could feed her properly, we saw neighbour Pete driving up and my big wave startled the poor horse.</p>
+
+<p>Pete pulled over and we had a good catch up.  He said the horse was Courtney’s and was named ‘Champ’.  Courtney and Kate were in Germany (Courtney would be playing tennis) and Pete was staying with Clarkey overnight then heading up to AgQuip in Gunnedah on Thursday.  He mentioned that he’d be doing some burning off later in the week.</p>
+
+<p>We had a big long chat and by that time it was dark, and we had to hurry back to make dinner for V&amp;B who must have been wondering what had happened to us - kidnapped by the bin monster haha</p>
+
+<p>Pete cooked us a delicious roast dinner - including the purple sweet potato which wasn’t amazing to be honest and we probably wouldn’t buy it again.  But it was worth a try!</p>
+
+<p>We were all too tired to be bothered watching a proper show, so we just watched the Block.  At some point Pete gave me some more notes from his day -</p>
+
+<ul>
+  <li>Lukas was still trying to find a painter - there was a lady painter who might be interested and he advised her that she should come take a look at the site as it’s a big job.</li>
+  <li>The roofers still have to come and put some caps on, which was why there were still some leaks.</li>
+  <li>The A/C guy would be coming tomorrow at 8 - he hadn’t been planning on it, but everyone had hassled him a bit as they had questions for him, particularly Mick.</li>
+  <li>One of the windows is missing a trim - Lukas will be getting in touch with them about sorting that along with the wrongly sized top panes.</li>
+  <li>Pete and Bill finished putting the cable trays up, except for one piece waiting on the bulkhead, which was set up temporarily.</li>
+  <li>They’d pulled 8 cables and Mick had only done 4 hehe (though I think his were more complicated).</li>
+  <li>They’d ordered the wrong clips (teeny tiny!)</li>
+  <li>There was some confusion over where the brick wall was and wasn’t - we’d agreed with Lukas to extend a section, but he hadn’t told Mick or the Brickies.</li>
+  <li>Pete spoke with Macho the pasterer about finishes and track and led lighting - the track should be good, has a good profile (I have no idea what any of this means hehe)</li>
+</ul>
+
+<div class="day-divider">
+    <span class="day-divider-date">Thurs 20 Aug</span>
+</div>
+
+<p>Poor Pete set his alarm to start work at midnight, then couldn’t find his laptop.  He’d had it up at the house site and thought he’d brought it back, but couldn’t find it in the house or the Shark.  He walked up to the house site but couldn’t find it there either.  Walked back and it was in the Shark after all, what a pain!</p>
+
+<p>The Brickies were the first arrivals again at 6:45. Lots of other arrivals petered in including some of the roofers in a different truck and trailer.</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/17.jpg" alt="" />
+    
+    
+</figure>
+
+<p>Pete and Bill headed up just after 8.  Vicki headed in to town at around 9 - to pick up some ???</p>
+
+<p>Mitre 10 made an interesting delivery at 9:11, but at 9:26 they backed out with most of it again so I guess it was just the insulation bits for us.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/18.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/19.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/20.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Vicki returned at about 9:45 and headed up to the house site.  She returned about 10mins later and headed back into town.  I think she spent a nice morning at the park and then picked up some supplies we’d missed for our nachos dinner, arriving back at the cottage at about 11:40.  Pete had been desperate for some chocolate milk and Vicki accidentally bought the Lactose Free version, but surprisingly it turned out OK!  The boys came down at 12:30 and we prepared lunch and caught up on the day so far - 1.2km of cable pulled now!</p>
+
+<p>I’d had a look around the garden just before lunch and saw a couple of areas of high activity.  It looked like some flying ants had hatched, and were being attacked by common ants as they tried to take off.  I also noticed shortly after that there were a lot of currawongs lurking about and they’d go on little flights and hover for a bit and dart around then go back to land.  I realised they were catching and eating some of the flying ants as they tried to get away.</p>
+
+<p>Some builders started leaving just before 2.  The roofers appeared to leave with some of the insulation that had just arrived - they better not be nicking stuff we paid for haha</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/21.jpg" alt="" />
+    
+    
+</figure>
+
+<p>Mick was last to leave today at 4:23 - shortly after I was summoned to the site and instructed to bring the drone and beers.</p>
+
+<p>Here are the daily progress shots -</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/71.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/72.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/73.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/74.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/75.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>The brickwork was coming along nicely.  I had a closer look at the protective membrane, which was interesting.  Also noticed these red dividers, which yesterday had been flush against the bricks but were now poking out.  I wondered what they were and Pete said they will end up leaving gaps there so the walls can breathe.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/76.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/77.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/78.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Mick, Pete and Bill had continued pulling cables.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 35%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/79.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 61%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/80.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Pete let me know that the A/C had been moved.  It was originally going to be outside the ‘future build’ area, but that had become a bit of a pain so everyone agreed on a new location - Pete helpfully demonstrated where haha</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/81.jpg" alt="" />
+    
+    
+</figure>
+
+<p>There was a nice sunset and it reflected on the new windows.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/82.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/83.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>We headed back to the cottage.  I had about an hour to nap before I had to get back to work.  Pete forgoed (forwent?) his nap so he could cook Nachos for V&amp;B.  We don’t normally cook big meals on Tues and Thurs as I am usually working. Pete will usually have noodles and I’ll usually have a snack when I finish work.  Tonight I worked from about 7-9:30, but I was able to eat the nachos at my desk at 8:30 and they were delicious.</p>
+
+<p>Pete had a nap from about 9:30 until midnight, when he had to get up for work again.</p>
+
+<div class="day-divider">
+    <span class="day-divider-date">Fri 21 Aug</span>
+</div>
+
+<p>Some amazing skies on Friday morning.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/33.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/34.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Vicki got a ripper shot up the driveway.</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/35.jpeg" alt="" />
+    
+    
+</figure>
+
+<p>The brickies were first again this morning at 6:52.  Someone else arrived at 6:59 and Lukas at 7:37 in a cute little truck.</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/36.jpg" alt="" />
+    
+    
+</figure>
+
+<p>Bill and Pete headed up just after 8, with Mick right behind them.</p>
+
+<p>Lukas left again at 8:09 and returned at 8:30.</p>
+
+<p>Pete and Bill headed down just after midday.  Pete finally unwrapped his rack.</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/125.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-embed-card">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; width: 100%;">
+        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/Y4W9QMKJQkk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+    </div>
+    
+</figure>
+
+<p>Lukas and his offsider headed off a bit after 2.</p>
+
+<p>Around 2:40, neighbour Pete started his burn off - it startled me at first, but then I remembered what he’d told us earlier in the week.  I went out to take a photo.  A couple of mins later he spotted me and gave me a wave :D</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/86.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/126.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/127.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>When I was checking the cameras on the weekend I saw Bill chopped a few of the bigger pieces of wood for us ♥︎</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/37.jpg" alt="" />
+    
+    
+</figure>
+
+<p>Pete called me up to the house site a bit after 4.  Mick and Jack were still there but didn’t want any beers and headed off soon after.  They’d wouldn’t be back until the following week.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/87.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/88.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/89.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/90.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 31%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/91.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Soooooo many cables - I think they were up to 2.4km now.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/92.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/93.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>We went to visit the cows with a bread offering.  They weren’t too interested, but one of them really wanted to bump and scratch his horns on the buggy.  I gave him some scratches too when he wasn’t looking hehe</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 61%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/94.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 35%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/95.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Look at his cute little tongue!!</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/96.jpg" alt="" />
+    
+    
+</figure>
+
+<p>Here’s how the house is looking from up the block.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/97.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/98.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>I had to get back to work for an hour or so, then I drove us in to the Roundabout Inn for dinner.  I’d been jealous of Pete’s parmigiana he had last Sat when we met with Uncle Trent and Bee, so I ordered that.  Pete can never remember which steak he likes best, but decided on the Prime scotch fillet for $42 and he was satisfied.  My parmy was underwhelming - it was dry, only just warm, and inexplicably had a weird aniseed/fennel taste - Vicki had ordered the same meal and hers didn’t have the same flavour.</p>
+
+<p>After dinner we headed to Woolies to buy a couple of things and somehow ended up spending $100.  One of the main reasons for the visit was to buy one Violet Crumble and one Crunchie as we had a very important comparison test to complete haha</p>
+
+<p>Later we watched Ted Lasso before an early night (well, early nap for Pete but then he had to work).  We forgot to do our Crunchie-Crumble experiment!</p>
+
+<div class="day-divider">
+    <span class="day-divider-date">Sat 22 Aug</span>
+</div>
+
+<p>An early start for the boys again on Saturday.  Vicki had to head back to Newcastle for a show, but would be back in the evening.  I thought the guys might have taken a day off, but it made sense to continue while the rest of the site was free and they could have free rein of all the ladders.</p>
+
+<p>I headed up to see Pete and Bill.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 34%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/99.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 60%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/100.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>I had to nip into town to get some supplies for lunch and dinner, so I took the Shark and headed in.  It was quite busy so I parked over in a back street.  First stop was the butcher to get some sausages for dinner.  I picked -</p>
+<ul>
+  <li>Pumpkin Fetta &amp; Shallots Lamb Sausages</li>
+  <li>Sweet Chilli Beef &amp; Plum Sausages</li>
+  <li>Thai Green Curry Coconut Lamb Sausages</li>
+</ul>
+
+<p>I took a photo so hopefully I could remember later which ones were which hehe</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/101.jpg" alt="" />
+    
+    
+</figure>
+
+<p>I got some supplies at IGA then headed to Roadies to get some Bacon &amp; Egg rolls for the boys.  They were packed as usual and I thought they’d take a while and I’d have time to go to Woolies in between, but the lady said there was no-one ahead of me, so I guess most people were ordering cakes and coffees or had their food already.  It was ready in about ten mins and I headed back to the car - there was a row of about 10 empty spaces, but for some reason two people felt the need to park either side of me, so annoying!</p>
+
+<p>A quick dash around Woolies to get the remaining bits for lunch and dinner - then home to hand out the bacon and egg treats.  They smelled so good I was having a lot of regret about not buying myself one haha unfortunately it was a bit of a fail as I’d forgottten Bill doesn’t like eggs!!  But he took the eggs off and I got to eat one and save one for my lunch, and he was happy enough with the bacon roll.  I’ll have to remember better next time!</p>
+
+<p>The boys got back to work and I headed back to the cottage to do some chores.  We met up again for lunch at about 1:30, having a nice sit and a chat out the side.  We started to pack up a bit before 2:30 - I had to go the long way as the Corellas had just landed and we didn’t want to disturb them hehe</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/102.jpg" alt="" />
+    
+    
+</figure>
+
+<p>I excitingly discovered the pumpkin seeds had started to sprout!</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/103.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/104.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>More chores and journal in the afternoon, then around 4:30 I headed up to see how Pete and Bill were getting on and take them some beers.  They’d made great progress pulling the cables.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 71%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/105.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 24%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/128.jpeg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>We had a nice visit with the cows while the sun was setting.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 58%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/106.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 38%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/107.jpg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 36%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/108.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 60%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/109.jpg" alt="" />
+    
+    
+        <figcaption class="caption-text">Wonks and his Mum.</figcaption> 
+    
+</figure>
+
+</div>
+
+<p>One of the cows had a muddy face but in the setting sun it looked quite golden and like she’d done her face up all pretty and was sneaking off for a night out on the town hehehe</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 61%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/110.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 34%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/111.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>Back at the cottage, Pete and Bill had their showers and had a bit of time to finally relax.  We debated waiting to have dinner with Vicki but coming up to 7 she was still only at Raymond Terrace so Bill thought it would be best we went ahead.  I took another photo of the sausages to try and match against the photo from this morning, but they were looking very similar!</p>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/112.jpg" alt="" />
+    
+    
+</figure>
+
+<p>In the end, I think we weren’t too sure about the curry ones.</p>
+
+<p>Vicki returned a bit after 8pm and we caught up on the day’s events.</p>
+
+<div class="day-divider">
+    <span class="day-divider-date">Sun 23 Aug</span>
+</div>
+
+<p>Another early start with Pete and Bill heading up to the house site just after 8.  Vicki headed up at about 9.  She’d requested Pete ask neighbour Pete if she could walk up his hill and he’d said yes - or we could take the buggy if we preferred.  It was all news to me and I was eventually invited to tag along, but as Pete and I had never been before I thought I’d rather wait until we could go together.  As it turned out, Pete and Bill had nearly finished their planned work, so V&amp;B decided to head home before lunch.  While they were finishing the last bits, I made some celebratory scones.  The first one looked pretty good but the mixture kept getting stickier and just attaching to my hands and I couldn’t shape them properly.  But they turned out OK in the end.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/113.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/114.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>I had made one batch and was about to put the second in the oven when everyone returned, a bit concerned that Bill couldn’t find his wallet.  V&amp;B hunted through their camper then Pete and Bill drove back up to look around the house site again.  I spent some time looking through the camera footage to try and ascertain where/when he last had it in his pocket.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 54%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/115.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 42%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/116.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>After looking everywhere a bunch of times, the wallet was eventually located in the camper, phew!</p>
+
+<p>We enjoyed some scones and finally remembered to do our Crunchie-Crumble experiment.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 61%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/117.jpg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 35%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/118.jpg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<p>I always thought I liked Crunchie best but now I’m not so sure!</p>
+
+<p>V&amp;B headed off at 11:25 and Pete and I drove in to town to run some errands.  I don’t have any more notes from this day and remarkably, as I finalise this entry it’s 112 days since the day!  But Pete had a few more photos from the afternoon, including an impressive truck full of doggos that we saw in the Woolies carpark, and some more of the cabling work he did that afternoon.</p>
+
+<div data-gallery="">
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/129.jpeg" alt="" />
+    
+    
+</figure>
+
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/130.jpeg" alt="" />
+    
+    
+</figure>
+
+<figure class="kg-card kg-image-card kg-image-inline" style="display: inline-block; vertical-align: top; margin-right: 10px; width: 48%;">
+    
+    <img src="/assets/images/journal-images/tugrabakh/Build-Week-22/131.jpeg" alt="" />
+    
+    
+</figure>
+
+</div>
+
+<hr />
+<p>1 - Pete naturally informed me that of course I am mistaken about the Brickies having the longest day, when clearly it was Bill and Pete who had the longest day!</p>
+
+                </div><!-- .post-content -->
+
+               
+
+                
+
+            </div><!-- .inner -->
+        </article>
+
+        
+
+
+
+
+
+
+<nav class="post-navigation">
+
+    <h2 class="screen-reader-text">Post navigation</h2>
+    <div class="nav-links">
+
+        
+        <a href="https://ambellina.github.io/Build-Week-21" class="nav-next">
+
+            
+            <div class="nav-bg" style="background-image: url(/assets/images/journal-images/tugrabakh/Build-Week-21/Cover.jpg)"></div>
+            
+
+            <div class="nav-inside">
+                <span class="nav-before">Previous</span>
+                <span class="nav-title">Build Week 21</span>
+                <span class="nav-date">August 16, 2026</span>
+            </div>
+
+        </a>
+        
+
+        
+
+    </div><!-- .nav-links-->
+</nav><!-- .post-navigation -->
+
+    </div><!-- .site-content -->
+</main><!-- .site-main -->
+
+
+        
+
+        
+
+        <aside class="sidebar">
+	<div class="sidebar-scrollable">
+		<div class="inner">
+			<div class="widget-area">
+	
+				<nav class="site-navigation">
+					<h2>Explore Website</h2>
+					<ul class="menu">
+						
+							<li class="menu-item"><a href="https://ambellina.github.io/cherrybrook-mollymook">Great Ocean Road Trip 2013-14</a></li>
+						
+					</ul>
+				</nav>
+
+				
+<section class="widget widget-text">
+    <h2 class="widget-title">About My Journal</h2>
+    <p>The Amazing Adventures of Amber + Family</p>
+</section>
+
+
+<!-- Create a sorted array of tags -->
+ 
+<section class="widget widget-tags">
+    <h2 class="widget-title"><a href="https://ambellina.github.io/tags/">Tags</a></h2>
+    <div class="tagcloud">
+        
+        <a class="button" href="https://ambellina.github.io/tag/birthday-trip-2026/">Birthday-Trip-2026
+            <span aria-hidden="true">
+                <span class="line left"></span>
+                <span class="line top"></span>
+                <span class="line right"></span>
+                <span class="line bottom"></span>
+            </span>
+        </a>
+        
+        <a class="button" href="https://ambellina.github.io/tag/dad-70-bonanza/">Dad-70-Bonanza
+            <span aria-hidden="true">
+                <span class="line left"></span>
+                <span class="line top"></span>
+                <span class="line right"></span>
+                <span class="line bottom"></span>
+            </span>
+        </a>
+        
+        <a class="button" href="https://ambellina.github.io/tag/great-ocean-road/">Great-Ocean-Road
+            <span aria-hidden="true">
+                <span class="line left"></span>
+                <span class="line top"></span>
+                <span class="line right"></span>
+                <span class="line bottom"></span>
+            </span>
+        </a>
+        
+        <a class="button" href="https://ambellina.github.io/tag/mum-birthday-2026/">Mum-Birthday-2026
+            <span aria-hidden="true">
+                <span class="line left"></span>
+                <span class="line top"></span>
+                <span class="line right"></span>
+                <span class="line bottom"></span>
+            </span>
+        </a>
+        
+        <a class="button" href="https://ambellina.github.io/tag/valenversary/">Valenversary
+            <span aria-hidden="true">
+                <span class="line left"></span>
+                <span class="line top"></span>
+                <span class="line right"></span>
+                <span class="line bottom"></span>
+            </span>
+        </a>
+        
+        <a class="button" href="https://ambellina.github.io/tag/tugrabakh/">tugrabakh
+            <span aria-hidden="true">
+                <span class="line left"></span>
+                <span class="line top"></span>
+                <span class="line right"></span>
+                <span class="line bottom"></span>
+            </span>
+        </a>
+        
+    </div>
+</section>
+
+				
+			</div><!-- .widget-area -->
+			<a class="sidebar-toggle">
+				<span class="screen-reader-text">Close</span>
+				<span class="icon" aria-hidden="true"></span>
+			</a>
+		</div><!-- .inner -->
+	</div><!-- .sidebar-scrollable -->
+</aside><!-- .sidebar -->
+        <footer class="site-footer">
+    <div class="inner">
+
+        <div class="offsite-links">
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+    
+
+    
+
+    <a href="/rss/" class="circle" target="_blank">
+        <i class="icon-feed" aria-hidden="true"></i>
+        <span class="screen-reader-text">RSS</span>
+    </a>
+
+</div><!-- .offsite-links -->
+        <div class="site-info">
+            <a href="#">My Journal</a> &copy; 2026 . Powered by
+            <a target="_jeckyll" href="https://jekyllrb.com/">Jekyll</a>.
+        </div><!-- .site-info -->
+
+        <a href="#page" class="arrow-up" title="Back to Top"><span class="screen-reader-text">Back to the top</span></a>
+
+    </div><!-- .inner -->
+</footer><!-- .site-footer -->
+
+    </div><!-- .site -->
+
+    <!-- Javascript Assets -->
+    <script src="https://ambellina.github.io/assets/js/jquery-3.2.1.min.js"></script>
+    <script src="https://ambellina.github.io/assets/js/plugins.js?v=202612130850340000"></script>
+    <script src="https://ambellina.github.io/assets/js/custom.js?v=202612130850340000"></script>
+
+    
+</body>
+
+</html>
